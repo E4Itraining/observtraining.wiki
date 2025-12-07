@@ -802,7 +802,7 @@ HPC cluster observability requires a specific approach that combines:
 
 VictoriaMetrics, coupled with specialized Prometheus exporters, offers a robust and performant solution to meet these challenges. Investment in comprehensive observability pays off quickly: early failure detection, resource utilization optimization, and reduced time lost on failed jobs.
 
-## Appendix: Deployment Checklist
+## Appendix1 : Deployment Checklist
 
 - [ ] Exporters deployed on all nodes (node, dcgm, ipmi)
 - [ ] vmagent configured with adaptive scraping
@@ -815,6 +815,4 @@ VictoriaMetrics, coupled with specialized Prometheus exporters, offers a robust 
 - [ ] Backup and disaster recovery tested
 - [ ] Operations team training completed
 
-*Article written as part of the Monitoring360 Program - Industrial Observability*
-
-*For more information on VictoriaMetrics training and HPC observability, contact Erythix / Aureonis.*
+## Appendix 2: [Architecture model](https://github.com/E4Itraining/observtraining/blob/main/HPC%20Observability%20-%20Architecture%20Diagrams.pdf)
