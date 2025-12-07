@@ -822,4 +822,4 @@ VictoriaMetrics, couplé aux exporters Prometheus spécialisés, offre une solut
 - [ ] Formation équipe exploitation
 
 
-
+[Schéma d'architecture](https://github.com/E4Itraining/observtraining/blob/main/hpc-observability-diagrams-2.html)
