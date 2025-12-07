@@ -1,7 +1,6 @@
  
 ## Guide complet pour une infrastructure de calcul haute performance observable
 
----
 
 ## Introduction
 
@@ -9,9 +8,8 @@ Le High Performance Computing (HPC) représente un défi unique en matière d'ob
 
 Cet article présente une architecture d'observabilité complète, adaptée aux contraintes spécifiques du HPC : échelle massive, hétérogénéité des métriques, criticité des workloads, et nécessité d'une empreinte minimale sur les ressources de calcul.
 
----
 
-## 1. Les défis spécifiques de l'observabilité HPC
+## 1. Quels sont les défis spécifiques de l'observabilité HPC?
 
 ### 1.1 Échelle et cardinalité
 
@@ -34,9 +32,9 @@ L'observabilité doit couvrir simultanément :
 
 Chaque cycle CPU consommé par le monitoring est un cycle volé au calcul. L'infrastructure d'observabilité doit avoir une empreinte minimale, typiquement inférieure à 1% des ressources.
 
----
 
-## 2. Architecture de référence
+
+## 2. Proposition d'une architecture de référence
 
 ### 2.1 Vue d'ensemble
 
@@ -131,7 +129,6 @@ Chaque cycle CPU consommé par le monitoring est un cycle volé au calcul. L'inf
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
----
 
 ## 3. Couche de collecte : les exporters essentiels
 
@@ -267,8 +264,6 @@ lustre_mdt_stats_close_total
 lustre_mdt_stats_getattr_total
 ```
 
----
-
 ## 4. Architecture de stockage avec VictoriaMetrics
 
 ### 4.1 Pourquoi VictoriaMetrics pour le HPC ?
@@ -396,7 +391,6 @@ Pour un cluster de 1000 nœuds avec GPU :
 | vmstorage (x3) | - | ~50GB chacun | 32GB | 8 cores |
 | vmselect (x3) | - | - | 16GB | 8 cores |
 
----
 
 ## 5. Logs et traces applicatifs
 
@@ -460,8 +454,6 @@ La puissance de l'observabilité vient de la corrélation. Dans Grafana, configu
   ]
 }
 ```
-
----
 
 ## 6. Alerting intelligent
 
@@ -578,9 +570,8 @@ Un pattern crucial en HPC est la détection des nœuds "sick" — fonctionnels m
     description: "GPU utilization 30% inférieure à la moyenne du job"
 ```
 
----
 
-## 7. Dashboards Grafana
+## 7. Quelques dashboards avec Grafana
 
 ### 7.1 Dashboard Overview Cluster
 
@@ -676,8 +667,6 @@ Un pattern crucial en HPC est la détection des nœuds "sick" — fonctionnels m
 │                                                                         │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
-
----
 
 ## 8. Intégration avec Slurm
 
@@ -777,8 +766,6 @@ avg by (partition) (
 )
 ```
 
----
-
 ## 9. Bonnes pratiques et recommandations
 
 ### 9.1 Performance et scalabilité
@@ -809,7 +796,6 @@ avg by (partition) (
 3. **Documentation** : maintenir un wiki avec les métriques et leur signification
 4. **Revue périodique** : analyser les tendances mensuellement
 
----
 
 ## 10. Conclusion
 
@@ -821,7 +807,6 @@ L'observabilité d'un cluster HPC nécessite une approche spécifique qui combin
 
 VictoriaMetrics, couplé aux exporters Prometheus spécialisés, offre une solution robuste et performante pour relever ces défis. L'investissement dans une observabilité complète se rentabilise rapidement : détection précoce des pannes, optimisation de l'utilisation des ressources, et réduction du temps perdu sur les jobs échoués.
 
----
 
 ## Annexe : Checklist de déploiement
 
@@ -836,9 +821,5 @@ VictoriaMetrics, couplé aux exporters Prometheus spécialisés, offre une solut
 - [ ] Backup et disaster recovery testés
 - [ ] Formation équipe exploitation
 
----
 
-*Article rédigé dans le cadre du programme Monitoring360 - Observabilité Industrielle*
-
-*Pour plus d'informations sur les formations VictoriaMetrics et l'observabilité HPC, contactez Erythix / Aureonis.*
 
