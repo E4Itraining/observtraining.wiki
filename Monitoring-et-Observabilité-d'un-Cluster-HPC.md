@@ -13,11 +13,11 @@ Cet article présente une architecture d'observabilité complète, adaptée aux 
 
 ### 1.1 Échelle et cardinalité
 
-Un cluster HPC moderne peut compter plusieurs milliers de nœuds, chacun équipé de multiples CPU, GPU, interfaces réseau haute performance et systèmes de stockage. La cardinalité des métriques explose rapidement : avec 1000 nœuds, 8 GPU par nœud et 50 métriques par GPU, on atteint déjà 400 000 séries temporelles rien que pour les GPU.
+Un cluster HPC moderne peut compter plusieurs milliers de nœuds, chacun équipé de multiples CPU, GPU, interfaces réseau haute performance et systèmes de stockage. La cardinalité des métriques explose rapidement : avec 1000 nœuds, 8 GPU par nœud et 50 métriques par GPU et on atteint déjà 400 000 séries temporelles rien que pour les GPU!.
 
 ### 1.2 Criticité des jobs longs
 
-Les simulations scientifiques ou industrielles peuvent s'exécuter pendant des jours, voire des semaines. L'interruption d'un tel job représente une perte considérable en temps de calcul et en énergie. La détection précoce des anomalies devient cruciale.
+Les simulations scientifiques ou industrielles peuvent s'exécuter pendant des jours, voire des semaines. L'interruption d'un tel job représente une perte considérable en temps de calcul et en énergie. La détection précoce des anomalies devient dans ce cas cruciale.
 
 ### 1.3 Hétérogénéité des couches
 
